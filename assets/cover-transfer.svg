@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-label="File transfer">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b3d5c"/><stop offset="1" stop-color="#0ea5a5"/></linearGradient></defs>
+  <rect width="800" height="420" fill="url(#g)"/>
+  <circle cx="700" cy="60" r="110" fill="#fff" opacity="0.08"/><circle cx="80" cy="360" r="90" fill="#fff" opacity="0.08"/>
+  <g transform="rotate(-6 230 210)">
+    <rect x="150" y="90" width="160" height="240" rx="20" fill="#fff"/>
+    <rect x="164" y="108" width="132" height="176" rx="10" fill="#0b7d8f"/>
+    <rect x="182" y="130" width="96" height="70" rx="8" fill="#fff"/>
+    <rect x="194" y="142" width="72" height="8" rx="4" fill="#0e5f7a"/>
+    <rect x="194" y="158" width="48" height="8" rx="4" fill="#0e5f7a"/>
+    <rect x="194" y="174" width="60" height="8" rx="4" fill="#0e5f7a"/>
+    <rect x="182" y="214" width="96" height="12" rx="6" fill="#e9eff8"/>
+    <rect x="182" y="236" width="96" height="12" rx="6" fill="#e9eff8"/>
+    <rect x="164" y="300" width="132" height="10" rx="5" fill="#e9eff8"/>
+  </g>
+  <g transform="rotate(6 570 210)">
+    <rect x="490" y="90" width="160" height="240" rx="20" fill="#08222f" stroke="#fff" stroke-opacity="0.25" stroke-width="2"/>
+    <rect x="504" y="108" width="132" height="176" rx="10" fill="#0e5f7a"/>
+    <circle cx="570" cy="165" r="26" fill="#f0a92e"/>
+    <path d="M557 195 q13 -18 26 0 q-13 9 -26 0z" fill="#ffd97a"/>
+    <rect x="522" y="214" width="96" height="12" rx="6" fill="#0e5f7a"/>
+    <rect x="522" y="236" width="96" height="12" rx="6" fill="#0e5f7a"/>
+    <rect x="504" y="300" width="132" height="10" rx="5" fill="#08222f"/>
+  </g>
+  <g stroke="#ffd97a" stroke-width="6" stroke-linecap="round" fill="none">
+    <path d="M330 185 h140"/>
+    <path d="M445 170 l25 15 -25 15"/>
+    <path d="M470 235 h-140"/>
+    <path d="M355 220 l-25 15 25 15"/>
+  </g>
+  <circle cx="400" cy="185" r="10" fill="#ffd97a"/>
+  <circle cx="400" cy="235" r="10" fill="#ffd97a"/>
+  <g fill="#ffd97a"><path d="M80 70l6 14 14 6-14 6-6 14-6-14-14-6 14-6z"/><path d="M700 300l5 11 11 5-11 5-5 11-5-11-11-5 11-5z"/></g>
+</svg>
