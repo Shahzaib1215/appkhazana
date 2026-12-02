@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-label="Sleep tracker apps">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e1b4b"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
+    <mask id="moon"><rect width="800" height="420" fill="white"/><circle cx="445" cy="170" r="95" fill="black"/></mask>
+  </defs>
+  <rect width="800" height="420" fill="url(#g)"/>
+  <circle cx="700" cy="60" r="110" fill="#fff" opacity="0.08"/><circle cx="80" cy="360" r="90" fill="#fff" opacity="0.08"/>
+  <circle cx="400" cy="205" r="110" fill="#fde68a" mask="url(#moon)"/>
+  <g fill="#fff">
+    <circle cx="540" cy="110" r="7"/>
+    <circle cx="260" cy="120" r="5"/>
+    <circle cx="570" cy="210" r="5"/>
+    <circle cx="240" cy="250" r="6"/>
+    <circle cx="530" cy="310" r="6"/>
+    <circle cx="290" cy="335" r="5"/>
+    <path d="M600 130 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3 z"/>
+    <path d="M210 180 l2 7 7 2 -7 2 -2 7 -2 -7 -7 -2 7 -2 z"/>
+  </g>
+  <circle cx="640" cy="290" r="34" fill="#fff"/><text x="640" y="302" font-family="sans-serif" font-size="30" fill="#4f46e5" text-anchor="middle" font-weight="bold">5</text>
+</svg>
