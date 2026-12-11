@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-label="Free calorie counter apps">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14532d"/><stop offset="1" stop-color="#22c55e"/></linearGradient></defs>
+  <rect width="800" height="420" fill="url(#g)"/>
+  <circle cx="700" cy="60" r="110" fill="#fff" opacity="0.08"/><circle cx="80" cy="360" r="90" fill="#fff" opacity="0.08"/>
+  <rect x="315" y="55" width="170" height="310" rx="24" fill="#fff"/>
+  <circle cx="400" cy="165" r="62" fill="none" stroke="#e2e8f0" stroke-width="18"/>
+  <path d="M400 103a62 62 0 1 1-44 106" fill="none" stroke="#16a34a" stroke-width="18" stroke-linecap="round"/>
+  <text x="400" y="158" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="bold" fill="#14532d">1,850</text>
+  <text x="400" y="186" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#64748b">kcal left</text>
+  <rect x="345" y="255" width="110" height="13" rx="6" fill="#cbd5e1"/>
+  <rect x="345" y="283" width="80" height="13" rx="6" fill="#cbd5e1"/>
+  <rect x="345" y="318" width="50" height="24" rx="8" fill="#f59e0b"/>
+  <rect x="405" y="318" width="50" height="24" rx="8" fill="#0ea5e9"/>
+  <circle cx="225" cy="150" r="42" fill="#f97316"/><path d="M225 108c4-22 22-30 38-28-2 20-16 32-38 28z" fill="#16a34a"/>
+  <circle cx="580" cy="275" r="38" fill="#ef4444"/><path d="M580 237c4-20 20-27 34-25-2 18-14 29-34 25z" fill="#16a34a"/>
+</svg>
